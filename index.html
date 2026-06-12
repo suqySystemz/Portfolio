@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel Lomeli · Developer Portfolio</title>
+  <link rel="icon" type="image/ico" href="yokiryuchibi.ico">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">angel<span>.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <p class="hero-eyebrow">// Available for freelance work</p>
+  <h1 class="hero-name">Angel <span class="accent">Lomeli</span></h1>
+  <p class="hero-subtitle">React &amp; Flutter Developer · Cisco Networking · Puerto Vallarta, MX</p>
+
+  <div class="terminal">
+    <div class="terminal-bar">
+      <div class="dot dot-r"></div>
+      <div class="dot dot-y"></div>
+      <div class="dot dot-g"></div>
+      <span class="terminal-title">angel@dev ~ bash</span>
+    </div>
+    <div class="terminal-body" id="termBody">
+      <div class="terminal-line">
+        <span class="prompt">❯ </span>
+        <span class="cmd" id="termText"></span>
+        <span class="cursor"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> View Projects</a>
+    <a href="#contact"  class="btn btn-secondary"><i class="fa-solid fa-envelope"></i> Contact me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">01 // about me</div>
+  <h2 class="section-title">Who I <span>Am</span></h2>
+  <div class="divider"></div>
+  <div class="about-grid fade-in">
+    <div class="about-text">
+      <p>I'm a computer systems engineer from <strong>Puerto Vallarta, Mexico</strong>, building web and mobile experiences with <strong>React JS</strong>, <strong>Flutter</strong> and <strong>Networking</strong></p>
+      <p>I'm currently finishing my <strong>Bachelor's in Computer Systems Engineering</strong> at ICEP University, while also pursuing the <strong>Cisco CCNA</strong> certification — because networking and software developing are key.</p>
+      <p>I enjoy working with clients directly and delivering clean, practical solutions that actually run in the real world.</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat-card"><span class="stat-num">2+</span><span class="stat-label">Years building with React</span></div>
+      <div class="stat-card"><span class="stat-num">2</span><span class="stat-label">Languages (ES / EN)</span></div>
+      <div class="stat-card"><span class="stat-num">5+</span><span class="stat-label">Freelance projects</span></div>
+      <div class="stat-card"><span class="stat-num">CCNA</span><span class="stat-label">In progress (200-301)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">02 // my stack</div>
+  <h2 class="section-title">Tech <span>Skills</span></h2>
+  <div class="divider"></div>
+  <div class="fade-in">
+
+    <div class="skills-category">
+      <div class="skills-cat-label">Frontend &amp; Mobile</div>
+      <div class="skills-grid">
+        <div class="skill-tag"><span class="icon">⚛️</span> React JS</div>
+        <div class="skill-tag"><span class="icon">📱</span> Flutter</div>
+        <div class="skill-tag"><span class="icon">🎯</span> Dart</div>
+        <div class="skill-tag"><span class="icon">🟨</span> JavaScript</div>
+        <div class="skill-tag"><span class="icon">🟦</span> TypeScript</div>
+        <div class="skill-tag"><span class="icon">🌐</span> HTML / CSS</div>
+      </div>
+    </div>
+
+    <div class="skills-category">
+      <div class="skills-cat-label">Backend &amp; Tools</div>
+      <div class="skills-grid">
+        <div class="skill-tag"><span class="icon">🐍</span> Python</div>
+        <div class="skill-tag"><span class="icon">⚙️</span> C++</div>
+        <div class="skill-tag"><span class="icon">🐙</span> Git / GitHub</div>
+        <div class="skill-tag"><span class="icon">🔌</span> REST APIs</div>
+        <div class="skill-tag"><span class="icon">🗄️</span> Firebase</div>
+        <div class="skill-tag"><span class="icon">🗄️</span> MySQL</div>
+
+      </div>
+    </div>
+
+    <div class="skills-category">
+      <div class="skills-cat-label">Infrastructure</div>
+      <div class="skills-grid">
+        <div class="skill-tag"><span class="icon">🔧</span> Cisco IOS</div>
+        <div class="skill-tag"><span class="icon">🌐</span> VLANs / Trunking</div>
+        <div class="skill-tag"><span class="icon">📡</span> LAN Design</div>
+        <div class="skill-tag"><span class="icon">🔒</span> Network Security</div>
+        <div class="skill-tag"><span class="icon">📷</span> IP Camera Systems</div>
+        <div class="skill-tag"><span class="icon">🔌</span> Cable Restructuring</div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">03 // what i've built</div>
+  <h2 class="section-title">Featured <span>Projects</span></h2>
+  <div class="divider"></div>
+  <div class="projects-grid">
+ 
+    <div class="project-card fade-in"  target="_blank" rel="noopener">
+      <div class="project-icon">📍</div>
+      <div class="project-title">FindLo <span class="project-link"><i class="fa-brands"></i></span></div>
+      <p class="project-desc">Mobile app that maps micro and small businesses in Puerto Vallarta, helping locals and tourists discover nearby services with an interactive map interface.</p>
+      <div class="project-tags">
+        <span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">Maps API</span><span class="ptag">Mobile</span>
+      </div>
+    </div>
+ 
+    <div class="project-card fade-in"  target="_blank" rel="noopener">
+      <div class="project-icon">📣</div>
+      <div class="project-title">Axioma Network <span class="project-link"><i class="fa-brands"></i></span></div>
+      <p class="project-desc">Full website for a marketing agency. Features service showcase, branding, and a contact section — built with React and delivered as a freelance project.</p>
+      <div class="project-tags">
+        <span class="ptag">React JS</span><span class="ptag">CSS</span><span class="ptag">Freelance</span>
+      </div>
+    </div>
+ 
+    <div class="project-card fade-in" target="_blank" rel="noopener">
+      <div class="project-icon">🎬</div>
+      <div class="project-title">Multimedia Converter <span class="project-link"><i class="fa-brands"></i></span></div>
+      <p class="project-desc">Desktop tool that converts video and image files between formats. Built in Python with a clean interface — drag, select format, convert.</p>
+      <div class="project-tags">
+        <span class="ptag">Python</span><span class="ptag">File I/O</span><span class="ptag">Desktop App</span>
+      </div>
+    </div>
+ 
+    <div class="project-card fade-in" target="_blank" rel="noopener">
+      <div class="project-icon">🖼️</div>
+      <div class="project-title">Gallery 3D <span class="project-link"><i class="fa-brands"></i></span></div>
+      <p class="project-desc">Interactive photo gallery with CSS 3D transforms and smooth animations. Cards flip, rotate, and transition on hover for a dynamic browsing experience.</p>
+      <div class="project-tags">
+        <span class="ptag">HTML</span><span class="ptag">CSS 3D</span><span class="ptag">JavaScript</span>
+      </div>
+    </div>
+ 
+    <div class="project-card fade-in" target="_blank" rel="noopener">
+      <div class="project-icon">🐾</div>
+      <div class="project-title">Mis Mascotas <span class="project-link"><i class="fa-brands"></i></span></div>
+      <p class="project-desc">Personal web page dedicated to Angel's pets. A fun front-end project showcasing responsive layout, custom design, and vanilla JS interactions.</p>
+      <div class="project-tags">
+        <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span>
+      </div>
+    </div>
+ 
+    <div class="project-card fade-in" target="_blank" rel="noopener">
+      <div class="project-icon">🧮</div>
+      <div class="project-title">Calculadora Web <span class="project-link"><i class="fa-brands"></i></span></div>
+      <p class="project-desc">Functional web calculator with clean UI, keyboard support, and operation history. Built from scratch with vanilla JavaScript and no dependencies.</p>
+      <div class="project-tags">
+        <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span>
+      </div>
+    </div>
+ 
+  </div>
+</section>
+
+<!-- FIELD WORK -->
+<section id="fieldwork">
+  <div class="section-label">04 // field work</div>
+  <h2 class="section-title">IT <span>& Field Work</span></h2>
+  <div class="divider"></div>
+  <div class="fw-grid fade-in">
+ 
+    <div class="fw-card">
+      <div class="fw-icon"><i class="fa-solid fa-network-wired"></i></div>
+      <div class="fw-body">
+        <div class="fw-title">LAN Network Design</div>
+        <div class="fw-sub">Hotels &amp; Airbnb Properties · Puerto Vallarta · 2025 – Present</div>
+        <p class="fw-desc">Designed and deployed wired LAN infrastructure for boutique hotels and Airbnb properties. Configured Cisco Catalyst 2960 switches with VLANs, 802.1Q trunking, STP, DHCP, and port security for guest and staff network segmentation.</p>
+        <div class="fw-tags">
+          <span class="ptag">Cisco IOS</span><span class="ptag">VLANs</span><span class="ptag">802.1Q</span><span class="ptag">STP</span><span class="ptag">DHCP</span>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="fw-card">
+      <div class="fw-icon"><i class="fa-solid fa-camera"></i></div>
+      <div class="fw-body">
+        <div class="fw-title">IP Security Camera Systems</div>
+        <div class="fw-sub">CBTis 68 &amp; Freelance · Puerto Vallarta · 2024 – Present</div>
+        <p class="fw-desc">Installed, reconfigured, and repaired IP camera systems and NVRs for educational and commercial clients. Performed full RJ45 re-crimping, cable runs, and on-site troubleshooting of PoE connectivity and image quality issues.</p>
+        <div class="fw-tags">
+          <span class="ptag">IP Cameras</span><span class="ptag">NVR</span><span class="ptag">PoE</span><span class="ptag">RJ45</span>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="fw-card">
+      <div class="fw-icon"><i class="fa-solid fa-ethernet"></i></div>
+      <div class="fw-body">
+        <div class="fw-title">Structured Cabling</div>
+        <div class="fw-sub">Freelance · Puerto Vallarta · 2024 – Present</div>
+        <p class="fw-desc">End-to-end structured cabling for small and medium businesses — cable routing, RJ45 termination, patch panel organization, and continuity testing. Clean installs built to last.</p>
+        <div class="fw-tags">
+          <span class="ptag">Cat5e / Cat6</span><span class="ptag">RJ45 Crimping</span><span class="ptag">Patch Panels</span><span class="ptag">Cable Testing</span>
+        </div>
+      </div>
+    </div>
+ 
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">05 // Reach me out</div>
+  <h2 class="section-title">Contact <span>Me</span></h2>
+  <div class="divider"></div>
+  <div class="contact-inner fade-in">
+    <p>Available for web and mobile projects. Whether you need a React app, a Flutter mobile build, or just want to chat about tech — I'm open!</p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:angel.eldoctorpiedra21@gmail.com"><i class="fa-solid fa-envelope"></i> angel.eldoctorpiedra21@gmail.com</a>
+      <a class="contact-link" href="https://github.com/suqySystemz" target="_blank"><i class="fa-brands fa-github"></i> github.com/suqySystemz</a>
+      <a class="contact-link" href="tel:+523224180268"><i class="fa-solid fa-phone"></i> +52 322 418 0268</a>
+      <a class="contact-link" href="#"><i class="fa-solid fa-map-pin"></i> Puerto Vallarta, Jalisco, Mexico</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  Built by <span>Angel Lomeli</span> · 2025
+</footer>
+
+<script>
+// ── Terminal animation ──────────────────────────────────────────────────────
+const lines = [
+  { cmd: 'whoami',          out: 'angel — react & flutter dev' },
+  { cmd: 'cat skills.json', out: '["React", "Flutter", "Python", "Cisco"]' },
+  { cmd: 'ls projects/',    out: 'dashboard/  mobile-app/  api-client/  landing/' },
+  { cmd: 'echo $STATUS',    out: '✓ Available for freelance work' },
+];
+
+let li = 0, ci = 0, phase = 'typing';
+const textEl = document.getElementById('termText');
+const body   = document.getElementById('termBody');
+
+function tick() {
+  const line = lines[li];
+  if (phase === 'typing') {
+    if (ci < line.cmd.length) {
+      textEl.textContent += line.cmd[ci++];
+      setTimeout(tick, 55 + Math.random() * 30);
+    } else {
+      phase = 'output';
+      setTimeout(tick, 500);
+    }
+  } else if (phase === 'output') {
+    const out = document.createElement('div');
+    out.className = 'terminal-line output' + (li === lines.length - 1 ? ' ok' : '');
+    out.textContent = '  ' + line.out;
+    body.insertBefore(out, body.lastElementChild.nextSibling);
+    phase = 'pause';
+    setTimeout(tick, 900);
+  } else {
+    li = (li + 1) % lines.length;
+    ci = 0;
+    phase = 'typing';
+    textEl.textContent = '';
+    while (body.children.length > 5) body.removeChild(body.firstChild);
+    setTimeout(tick, 200);
+  }
+}
+setTimeout(tick, 1200);
+
+// ── Scroll fade-in ──────────────────────────────────────────────────────────
+const obs = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 120);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+</script>
+
+</body>
+</html>
